@@ -1,0 +1,68 @@
+<!doctype>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LEELOADS — Video Downloader</title>
+  <meta name="theme-color" content="#0d0d0d">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <main class="terminal-shell">
+    <header class="masthead">
+      <div class="logo-block">
+        <span class="logo-mark">LL</span>
+        <div>
+          <h1>LEELOADS</h1>
+          <p>PUBLIC VIDEO TERMINAL</p>
+        </div>
+      </div>
+      <div class="status-light"><span></span> SYSTEM ONLINE</div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">// DIRECT MEDIA ACCESS</p>
+        <h2>Paste a link.<br><em>Take the moment.</em></h2>
+        <p class="disclaimer">Download only content you own or have permission to use.</p>
+      </div>
+
+      <form id="downloadForm" class="download-console">
+        <label for="videoUrl">POST / REEL / VIDEO URL</label>
+        <div class="input-row">
+          <span class="prompt">&gt;</span>
+          <input id="videoUrl" name="url" type="url" required autocomplete="url"
+            placeholder="https://www.tiktok.com/@user/video/...">
+          <button id="fetchButton" type="submit">FETCH</button>
+        </div>
+
+        <div class="platform-row" aria-label="Supported platforms">
+          <button type="button" class="platform" data-example="https://www.facebook.com/watch/?v=">FACEBOOK</button>
+          <button type="button" class="platform" data-example="https://www.instagram.com/reel/">INSTAGRAM</button>
+          <button type="button" class="platform" data-example="https://www.tiktok.com/@lee/video/">TIKTOK</button>
+        </div>
+
+        <fieldset id="qualityFieldset" class="quality-fieldset hidden">
+          <legend>SELECT QUALITY</legend>
+          <div id="qualityOptions" class="quality-options"></div>
+        </fieldset>
+
+        <div id="result" class="result hidden" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section class="feature-strip">
+      <article><span>01</span><h3>PASTE</h3><p>Copy the original post link.</p></article>
+      <article><span>02</span><h3>FETCH</h3><p>LEELOADS reads available formats.</p></article>
+      <article><span>03</span><h3>DOWNLOAD</h3><p>Save MP4 directly to your device.</p></article>
+    </section>
+
+    <footer>
+      <p>LEELOADS <span>© 2026</span></p>
+      <p>RESPECT COPYRIGHT · FOLLOW PLATFORM TERMS</p>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
